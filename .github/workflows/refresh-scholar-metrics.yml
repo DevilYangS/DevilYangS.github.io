@@ -6,6 +6,11 @@ on:
   schedule:
     - cron: "17 2 * * *"   # 02:17 UTC daily = 10:17 Asia/Shanghai
   workflow_dispatch:
+    inputs:
+      force_rebuild:
+        description: "Trigger a site rebuild even when metrics are unchanged"
+        required: false
+        default: "false"
 
 permissions:
   contents: write
@@ -42,7 +47,7 @@ jobs:
           git push origin HEAD:refs/heads/al-folio-redesign
 
       - name: Trigger site rebuild
-        if: steps.metrics.outputs.changed == 'true'
+        if: steps.metrics.outputs.changed == 'true' || inputs.force_rebuild == 'true'
         run: |
           curl -sS -f -X POST \
             -H "Authorization: Bearer ${{ github.token }}" \
