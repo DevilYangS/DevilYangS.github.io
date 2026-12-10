@@ -8,6 +8,7 @@ only writes when they changed, so a blocked response never overwrites data.
 import os
 import re
 import sys
+from urllib.parse import quote
 from datetime import datetime, timezone, timedelta
 
 import requests
@@ -27,6 +28,11 @@ URLS = [
     "https://scholar.google.com.hk/citations?hl=en&user=" + UID,
     "https://scholar.google.co.uk/citations?hl=en&user=" + UID,
 ]
+# GitHub Actions runner IPs are usually blocked (HTTP 403) by Scholar.
+# Fall back to a public read-only proxy, which fetches the page from its own IP.
+PROXY_URLS = [
+    "https://api.allorigins.win/raw?url=" + quote(u, safe="") for u in URLS[:2]
+]
 
 
 def parse(html):
@@ -45,8 +51,8 @@ def parse(html):
 
 def fetch():
     errs = []
-    for url in URLS:
-        for attempt in range(2):
+    for url in URLS + PROXY_URLS:
+        for attempt in range(2 if url in URLS else 1):
             try:
                 r = requests.get(url, headers=HEADERS, timeout=45)
                 if r.status_code == 200:
