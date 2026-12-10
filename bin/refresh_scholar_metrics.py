@@ -1,15 +1,18 @@
 #!/usr/bin/env python3
 """Refresh Google Scholar aggregate metrics into _data/scholar_metrics.yml.
 
-Runs from the scheduled workflow on the default branch, which checks out
-al-folio-redesign. Tries several Scholar hosts, validates the numbers, and
-only writes when they changed, so a blocked response never overwrites data.
+Invoked by the scheduled workflow on the default branch (which checks out
+al-folio-redesign). GitHub Actions IPs get HTTP 403 from Scholar, so the
+job first tries direct hosts and then a read-only public proxy with retries.
+Only validated, changed numbers are written -- a blocked response never
+clobbers the published values.
 """
 import os
 import re
 import sys
-from urllib.parse import quote
+import time
 from datetime import datetime, timezone, timedelta
+from urllib.parse import quote
 
 import requests
 import yaml
@@ -23,15 +26,10 @@ HEADERS = {
     ),
     "Accept-Language": "en-US,en;q=0.9",
 }
-URLS = [
+DIRECT = [
     "https://scholar.google.com/citations?hl=en&user=" + UID,
     "https://scholar.google.com.hk/citations?hl=en&user=" + UID,
     "https://scholar.google.co.uk/citations?hl=en&user=" + UID,
-]
-# GitHub Actions runner IPs are usually blocked (HTTP 403) by Scholar.
-# Fall back to a public read-only proxy, which fetches the page from its own IP.
-PROXY_URLS = [
-    "https://api.allorigins.win/raw?url=" + quote(u, safe="") for u in URLS[:2]
 ]
 
 
@@ -51,19 +49,37 @@ def parse(html):
 
 def fetch():
     errs = []
-    for url in URLS + PROXY_URLS:
-        for attempt in range(2 if url in URLS else 1):
+    for url in DIRECT:
+        try:
+            r = requests.get(url, headers=HEADERS, timeout=30)
+            if r.status_code == 200:
+                got = parse(r.text)
+                if got:
+                    return got
+                errs.append(url.split("/")[2] + ": no metrics table")
+            else:
+                errs.append(url.split("/")[2] + ": HTTP " + str(r.status_code))
+        except Exception as exc:
+            errs.append(url.split("/")[2] + ": " + str(exc)[:80])
+
+    # Public read-only proxy: fetches the page from its own IP, bypassing the
+    # datacenter-IP block. Add a cache-busting arg so we never get a stale copy.
+    for base in DIRECT[:2]:
+        target = base + "&_=" + str(int(time.time()))
+        proxy = "https://api.allorigins.win/raw?url=" + quote(target, safe="")
+        for attempt in range(3):
             try:
-                r = requests.get(url, headers=HEADERS, timeout=45)
+                r = requests.get(proxy, headers=HEADERS, timeout=45)
                 if r.status_code == 200:
                     got = parse(r.text)
                     if got:
                         return got
-                    errs.append(url.split("/")[2] + ": no metrics table")
+                    errs.append("allorigins: no metrics table")
                 else:
-                    errs.append(url.split("/")[2] + ": HTTP " + str(r.status_code))
+                    errs.append("allorigins: HTTP " + str(r.status_code))
             except Exception as exc:
-                errs.append(url.split("/")[2] + ": " + str(exc)[:100])
+                errs.append("allorigins: " + str(exc)[:80])
+            time.sleep(4)
     print("fetch failed: " + "; ".join(errs))
     return None
 
