@@ -36,16 +36,16 @@ My research interests include automated machine learning, neural architecture se
     <i class="ai ai-google-scholar"></i> Google Scholar
   </a>
   <a class="scholar-stat" href="https://scholar.google.com.hk/citations?user=arzbiNUAAAAJ&amp;hl=en" target="_blank" rel="noopener" title="Total citations on Google Scholar">
-    <span class="v">{{ site.data.scholar_metrics.citations | default: "1,325" }}</span><span class="k">Citations</span>
+    <span class="v">{{ site.data.scholar_metrics.citations | default: "1,388" }}</span><span class="k">Citations</span>
   </a>
   <a class="scholar-stat" href="https://scholar.google.com.hk/citations?user=arzbiNUAAAAJ&amp;hl=en" target="_blank" rel="noopener" title="h-index on Google Scholar">
     <span class="v">{{ site.data.scholar_metrics.h_index | default: 22 }}</span><span class="k">h-index</span>
   </a>
   <a class="scholar-stat" href="https://scholar.google.com.hk/citations?user=arzbiNUAAAAJ&amp;hl=en" target="_blank" rel="noopener" title="i10-index on Google Scholar">
-    <span class="v">{{ site.data.scholar_metrics.i10_index | default: 32 }}</span><span class="k">i10-index</span>
+    <span class="v">{{ site.data.scholar_metrics.i10_index | default: 35 }}</span><span class="k">i10-index</span>
   </a>
 </div>
-<p class="scholar-note">Google Scholar metrics as of {{ site.data.scholar_metrics.last_updated | default: "Oct. 26, 2026" }} &middot; {{ site.data.scholar_metrics.citations_since | default: "1,301" }} citations since 2021. Auto-refreshed periodically.</p>
+<p class="scholar-note">Google Scholar metrics as of {{ site.data.scholar_metrics.last_updated | default: "Dec. 10, 2026" }} &middot; {{ site.data.scholar_metrics.citations_since | default: "1,363" }} citations since 2021. Auto-refreshed periodically.</p>
 
 <div class="profile-links" markdown="0">
   <a class="profile-link" href="https://orcid.org/0000-0003-0837-5424" target="_blank" rel="noopener" title="ORCID iD: 0000-0003-0837-5424">
