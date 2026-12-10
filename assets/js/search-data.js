@@ -89,6 +89,9 @@ ninja.data = [{
           section: "News",},{id: "news-our-work-evolutionary-multitasking-based-neural-architecture-search-for-generalized-cognitive-diagnosis-in-intelligent-education-has-been-accepted-by-ieee-transactions-on-artificial-intelligence-tai",
           title: '🎉🎉 Our work “Evolutionary Multitasking-based Neural Architecture Search for Generalized Cognitive Diagnosis in...',
           description: "",
+          section: "News",},{id: "news-our-work-improving-knowledge-tracing-robustness-a-noise-agnostic-hierarchical-fusion-modeling-approach-has-been-accepted-by-ieee-transactions-on-computational-social-systems-tcss",
+          title: '🎉🎉 Our work “Improving Knowledge Tracing Robustness: A Noise-Agnostic Hierarchical Fusion Modeling Approach”...',
+          description: "",
           section: "News",},{
         id: 'social-cv',
         title: 'CV',
