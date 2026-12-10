@@ -86,6 +86,9 @@ ninja.data = [{
           section: "News",},{id: "news-our-paper-fedcd-a-fairness-aware-federated-cognitive-diagnosis-framework-has-been-accepted-by-acm-transactions-on-information-systems-tois",
           title: '🎓 Our paper “FedCD: A Fairness-aware Federated Cognitive Diagnosis Framework” has been accepted...',
           description: "",
+          section: "News",},{id: "news-our-work-evolutionary-multitasking-based-neural-architecture-search-for-generalized-cognitive-diagnosis-in-intelligent-education-has-been-accepted-by-ieee-transactions-on-artificial-intelligence-tai",
+          title: '🎉🎉 Our work “Evolutionary Multitasking-based Neural Architecture Search for Generalized Cognitive Diagnosis in...',
+          description: "",
           section: "News",},{
         id: 'social-cv',
         title: 'CV',
