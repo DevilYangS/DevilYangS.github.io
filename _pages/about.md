@@ -83,15 +83,15 @@ My research interests include automated machine learning, neural architecture se
 ## 🚀 Mambo Research Group
 
 <div class="mambo-intro" markdown="0">
-  <a href="https://github.com/MamboAuto" target="_blank" rel="noopener" class="mambo-logo-link">
+  <a href="https://mambolab.cc/" target="_blank" rel="noopener" class="mambo-logo-link">
     <img src="{{ '/assets/img/mambo_logo.png' | relative_url }}" alt="Mambo Research Group logo" class="mambo-logo">
   </a>
   <p>
-    I am a member of <a href="https://bimk.ahu.edu.cn/main.htm" target="_blank">BIMK</a> (Institute of Artificial Intelligence, Anhui University) and the leader of the <b>Mambo Research Group</b> (曼波课题组, <b>M</b>achine learning <b>A</b>ugmented <b>M</b>etaheuristics: <b>B</b>eyond <b>O</b>ptimization).
+    I am a member of <a href="https://bimk.ahu.edu.cn/main.htm" target="_blank">BIMK</a> (Institute of Artificial Intelligence, Anhui University) and the leader of the <a href="https://mambolab.cc/" target="_blank" rel="noopener"><b>Mambo Research Group</b></a> (曼波课题组, <b>M</b>achine learning <b>A</b>ugmented <b>M</b>etaheuristics: <b>B</b>eyond <b>O</b>ptimization).
     The group focuses on <b>machine learning &amp; optimization</b> — including evolutionary computation, neural architecture search, and trustworthy intelligent education — and open-sources its work on
     <a href="https://github.com/MamboAuto" target="_blank" rel="noopener">GitHub <i class="fa-brands fa-github"></i></a>
     (e.g., <a href="https://github.com/MamboAuto/FedCD" target="_blank">FedCD</a>, whose paper is published in <a href="https://doi.org/10.1145/3860629" target="_blank"><i>ACM TOIS</i> 2026</a>, and <a href="https://github.com/MamboAuto/NeuroEA-RL" target="_blank">NeuroEA-RL</a>).
-    Prospective students interested in these directions are welcome to reach out by email.
+    Prospective students interested in these directions are welcome to reach out by email. More about the group on our <a href="https://mambolab.cc/" target="_blank" rel="noopener">homepage</a>.
   </p>
 </div>
 
