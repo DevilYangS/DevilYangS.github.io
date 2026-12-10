@@ -84,6 +84,7 @@ My research interests include automated machine learning, neural architecture se
 
 <span class='anchor' id='news'></span>
 # 🔥 News
+- *2026.11*: &nbsp;🎉🎉 Our work "Evolutionary Multitasking-based Neural Architecture Search for Generalized Cognitive Diagnosis in Intelligent Education" has been accepted by **IEEE Transactions on Artificial Intelligence (TAI)**.
 - *2026.08*: &nbsp;🏆🏆 I received the <b><font color='red'>KDD 2026 Best Reviewer Award</font></b> at <a href='https://kdd2026.kdd.org/kdd-best-reviewers/'>KDD 2026</a>.
 - *2026.08*: &nbsp;🏆🏆 Our paper "<a href='https://github.com/DevilYangS/DevilYangS.github.io/raw/main/papers/trainable-evolutionary-algorithms.pdf'>Trainable Evolutionary Algorithms: A Reinforcement Learning Perspective on Algorithm Configuration</a>" won the <b><font color='red'>Best Paper Award</font></b> at <b>DOCS 2026</b> [<a href='https://raw.githubusercontent.com/DevilYangS/DevilYangS.github.io/main/images/docs2026_best_paper.png'>Award Certificate</a>].
 - *2026.07*: &nbsp;🏆🏆 I received the <b><font color='red'>ICML 2026 Gold Reviewer Award</font></b> [<a href='https://icml.cc/Conferences/2026/ProgramCommittee#gold'>Award List</a>].
