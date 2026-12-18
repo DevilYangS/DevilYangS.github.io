@@ -92,6 +92,9 @@ ninja.data = [{
           section: "News",},{id: "news-our-work-improving-knowledge-tracing-robustness-a-noise-agnostic-hierarchical-fusion-modeling-approach-has-been-accepted-by-ieee-transactions-on-computational-social-systems-tcss",
           title: '🎉🎉 Our work “Improving Knowledge Tracing Robustness: A Noise-Agnostic Hierarchical Fusion Modeling Approach”...',
           description: "",
+          section: "News",},{id: "news-our-work-privileged-guidance-for-learning-fitness-landscape-representations-from-limited-observations-has-been-accepted-by-international-conference-on-learning-representations-iclr-2027",
+          title: '🎉🎉 Our work “Privileged Guidance for Learning Fitness Landscape Representations from Limited Observations”...',
+          description: "",
           section: "News",},{
         id: 'social-cv',
         title: 'CV',
