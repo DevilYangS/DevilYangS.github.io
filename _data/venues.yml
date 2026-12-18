@@ -58,3 +58,7 @@
 
 "TAI":
   color: "#00629b"
+
+"ICLR":
+  url: https://iclr.cc/
+  color: "#3366cc"
