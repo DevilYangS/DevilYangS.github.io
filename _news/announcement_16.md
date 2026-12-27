@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-🎉🎉 Our work <b>"Improving Knowledge Tracing Robustness: A Noise-Agnostic Hierarchical Fusion Modeling Approach"</b> has been accepted by <b>IEEE Transactions on Computational Social Systems (TCSS)</b>!
+🎉🎉 Our work "<a href='/papers/nakt/'>Improving Knowledge Tracing Robustness: A Noise-Agnostic Hierarchical Fusion Modeling Approach</a>" has been accepted by <b>IEEE Transactions on Computational Social Systems (TCSS)</b>!

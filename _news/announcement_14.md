@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-🎓 Our paper <b>"FedCD: A Fairness-aware Federated Cognitive Diagnosis Framework"</b> has been accepted by <a href='https://dl.acm.org/journal/tois'><b>ACM Transactions on Information Systems (TOIS)</b></a>!
+🎓 Our paper "<a href='/papers/fedcd/'>FedCD: A Fairness-aware Federated Cognitive Diagnosis Framework</a>" has been accepted by <a href='https://dl.acm.org/journal/tois'><b>ACM Transactions on Information Systems (TOIS)</b></a>!
