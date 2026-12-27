@@ -5,7 +5,7 @@ nav: false
 paper_title: "Learning Patterns-Guided Data Generation for Knowledge Tracing"
 authors:
   - name: Haiping Ma
-  - name: Yu Yin
+  - name: Yi Yin
   - name: Ziwen Wang
   - name: Changqian Wang
   - name: Xiaoshan Yu
@@ -50,7 +50,7 @@ abstract: >
 bibtex: >-
   @inproceedings{ma2025patterns,
     title   = {Learning Patterns-Guided Data Generation for Knowledge Tracing},
-    author  = {Ma, Haiping and Yin, Yu and Wang, Ziwen and Wang, Changqian and Yu, Xiaoshan and Yang*, Shangshang and Zhang, Xingyi},
+    author  = {Ma, Haiping and Yin, Yi and Wang, Ziwen and Wang, Changqian and Yu, Xiaoshan and Yang*, Shangshang and Zhang, Xingyi},
     booktitle = {ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)},
     pages   = {2031--2041},
     year    = {2025},

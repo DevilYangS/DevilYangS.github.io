@@ -11,7 +11,7 @@ authors:
   - name: Cheng He
   - name: Xingyi Zhang
     star: true
-  - name: Kan Chen Tan
+  - name: Kay Chen Tan
   - name: Yaochu Jin
 affiliation: "IEEE Transactions on Neural Networks and Learning Systems, 2021"
 venue: "TNNLS 2021"
@@ -48,7 +48,7 @@ abstract: >
 bibtex: >-
   @article{yang2021gradient,
     title   = {A Gradient-Guided Evolutionary Approach to Training Deep Neural Networks},
-    author  = {Yang, Shangshang and Tian*, Ye and He, Cheng and Zhang*, Xingyi and Tan, Kan Chen and Jin, Yaochu},
+    author  = {Yang, Shangshang and Tian*, Ye and He, Cheng and Zhang*, Xingyi and Tan, Kay Chen and Jin, Yaochu},
     journal = {IEEE Transactions on Neural Networks and Learning Systems},
     volume   = {33},
     number   = {9},

@@ -5,7 +5,7 @@ nav: false
 paper_title: "Beyond Item Selection: Rethinking Ability Evolution in Computerized Adaptive Testing"
 authors:
   - name: Xiaoshan Yu
-  - name: Jing Li
+  - name: Jian Li
   - name: Shangshang Yang
     me: true
     star: true
@@ -46,7 +46,7 @@ abstract: >
 bibtex: >-
   @inproceedings{yu2026beyond,
     title   = {Beyond Item Selection: Rethinking Ability Evolution in Computerized Adaptive Testing},
-    author  = {Yu, Xiaoshan and Li, Jing and Yang*, Shangshang and Wang, Ziwen and Ma, Haiping and Zhang, Xingyi},
+    author  = {Yu, Xiaoshan and Li, Jian and Yang*, Shangshang and Wang, Ziwen and Ma, Haiping and Zhang, Xingyi},
     booktitle = {ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)},
     year    = {2026},
     doi     = {10.1145/3770855.3817615}

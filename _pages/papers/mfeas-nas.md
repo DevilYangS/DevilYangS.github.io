@@ -9,7 +9,7 @@ authors:
   - name: Ye Tian
   - name: Xiaoshu Xiang
     star: true
-  - name: Shicheng Peng
+  - name: Shichen Peng
   - name: Xingyi Zhang
     star: true
 affiliation: "IEEE Transactions on Cognitive and Developmental Systems, 2022"
@@ -51,7 +51,7 @@ abstract: >
 bibtex: >-
   @article{yang2022accelerating,
     title   = {Accelerating Evolutionary Neural Architecture Search via Multi-Fidelity Evaluation},
-    author  = {Yang, Shangshang and Tian, Ye and Xiang*, Xiaoshu and Peng, Shicheng and Zhang*, Xingyi},
+    author  = {Yang, Shangshang and Tian, Ye and Xiang*, Xiaoshu and Peng, Shichen and Zhang*, Xingyi},
     journal = {IEEE Transactions on Cognitive and Developmental Systems},
     volume   = {14},
     number   = {4},

@@ -5,7 +5,7 @@ nav: false
 paper_title: "Reconciling Efficiency and Effectiveness of Exercise Retrieval: An Uncertainty Reduction Hashing Approach for Computerized Adaptive Testing"
 authors:
   - name: Haiping Ma
-  - name: Yang Zhou
+  - name: Weiyuan Zhou
   - name: Xiaoshan Yu
   - name: Changqian Wang
   - name: Shangshang Yang
@@ -61,7 +61,7 @@ abstract: >
 bibtex: >-
   @inproceedings{ma2025reconciling,
     title   = {Reconciling Efficiency and Effectiveness of Exercise Retrieval: An Uncertainty Reduction Hashing Approach for Computerized Adaptive Testing},
-    author  = {Ma, Haiping and Zhou, Yang and Yu, Xiaoshan and Wang, Changqian and Yang*, Shangshang and Zhang, Limiao and Zhang, Xingyi},
+    author  = {Ma, Haiping and Zhou, Weiyuan and Yu, Xiaoshan and Wang, Changqian and Yang*, Shangshang and Zhang, Limiao and Zhang, Xingyi},
     booktitle = {ACM SIGIR Conference on Research and Development in Information Retrieval},
     pages   = {1044--1054},
     year    = {2025},

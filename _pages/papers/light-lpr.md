@@ -2,16 +2,16 @@
 layout: paper
 permalink: /papers/light-lpr/
 nav: false
-paper_title: "Enhancing Learning Path Recommendation via Knowledge Topology-Aware Sequence Optimization"
+paper_title: "LIGHT: Enhancing Learning Path Recommendation via Knowledge Topology-Aware Sequence Optimization"
 authors:
   - name: Xiaoshan Yu
   - name: Shangshang Yang
     me: true
     star: true
   - name: Ziwen Wang
-  - name: Shuang Song
+  - name: Siyu Song
   - name: Haiping Ma
-  - name: Zhen Cao
+  - name: Zhiguang Cao
   - name: Xingyi Zhang
 affiliation: "ACM SIGIR Conference on Research and Development in Information Retrieval, 2025"
 venue: "SIGIR 2025"
@@ -49,8 +49,8 @@ abstract: >
   model in the LPR task.
 bibtex: >-
   @inproceedings{yu2025enhancing,
-    title   = {Enhancing Learning Path Recommendation via Knowledge Topology-Aware Sequence Optimization},
-    author  = {Yu, Xiaoshan and Yang*, Shangshang and Wang, Ziwen and Song, Shuang and Ma, Haiping and Cao, Zhen and Zhang, Xingyi},
+    title   = {LIGHT: Enhancing Learning Path Recommendation via Knowledge Topology-Aware Sequence Optimization},
+    author  = {Yu, Xiaoshan and Yang*, Shangshang and Wang, Ziwen and Song, Siyu and Ma, Haiping and Cao, Zhiguang and Zhang, Xingyi},
     booktitle = {ACM SIGIR Conference on Research and Development in Information Retrieval},
     pages   = {306--315},
     year    = {2025},
